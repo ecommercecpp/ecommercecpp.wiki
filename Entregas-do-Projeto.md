@@ -11,9 +11,9 @@
 # Etapas do Projeto:
 Repositório com código completo, README.md indicando como compilar e executar o código.
 
-- [ ] Documentação (3pts).
-- [ ] Detalhamento do projeto.
-- [ ] Doxygen, comentários, endentação.
+- [x] Documentação (3pts).
+- [x] Detalhamento do projeto.
+- [x] Doxygen, comentários, endentação.
 - [x] Funcionamento correto (5 pts).
 - [x] Compila e executa, não apresenta crash, etc.
 - [x] Uso correto das boas práticas e dos conceitos de OO (10 pts).
